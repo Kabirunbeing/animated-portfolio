@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Kabeer - Full-Stack Developer Portfolio. Crafting complete digital experiences with modern web technologies.">
+    <title>Kabeer - Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-logo">
+            <span class="logo-text">KABEER</span>
+            <span class="logo-dot"></span>
+        </div>
+        <div class="nav-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link nav-link-cta">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Canvas for Three.js -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-content">
+            <div class="hero-label">Full-Stack Developer</div>
+            <h1 class="hero-title">
+                Building Complete
+                <span class="gradient-text">Digital Experiences</span>
+            </h1>
+            <p class="hero-description">
+                From backend architecture to polished interfaces — crafting meaningful technology with precision and
+                purpose.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        I'm Kabeer, a passionate full-stack developer dedicated to creating complete digital
+                        experiences.
+                        I love the entire development process — from architecting robust backend systems and designing
+                        clean APIs
+                        to crafting polished, responsive interfaces that users enjoy.
+                    </p>
+                    <p class="about-paragraph">
+                        Currently studying Computer Science at the University of the People, I'm committed to continuous
+                        growth
+                        and mastering modern development tools. My focus is on building meaningful, functional, and
+                        aesthetically
+                        pleasing technology that solves real problems.
+                    </p>
+                    <p class="about-paragraph">
+                        I believe in discipline, self-learning, and the power of clean code. Every project is an
+                        opportunity
+                        to push boundaries and create something exceptional.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-value">3+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">25+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Technical Expertise</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            <div class="skills-grid" id="skills-grid">
+                <!-- Skills will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Featured Work</span>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Backend Section -->
+    <section id="backend" class="section backend-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Server-Side Excellence</span>
+                <h2 class="section-title">Backend & APIs</h2>
+            </div>
+            <div class="backend-content">
+                <div class="backend-text">
+                    <p class="backend-description">
+                        I specialize in building scalable backend systems with clean architecture. From RESTful APIs
+                        to database modeling and server optimization, I ensure every system is robust, secure, and
+                        performant.
+                    </p>
+                    <div class="backend-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-text">
+                                <h4>API Design</h4>
+                                <p>RESTful architecture with clean endpoints</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🗄️</div>
+                            <div class="feature-text">
+                                <h4>Database Modeling</h4>
+                                <p>Efficient schemas and optimized queries</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🔒</div>
+                            <div class="feature-text">
+                                <h4>Security</h4>
+                                <p>Authentication, authorization, and data protection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="backend-visual" id="backend-visual">
+                    <!-- 3D visualization will be added here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frontend Section -->
+    <section id="frontend" class="section frontend-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">User Interface Craft</span>
+                <h2 class="section-title">Frontend & UI</h2>
+            </div>
+            <div class="frontend-content">
+                <div class="frontend-visual" id="frontend-visual">
+                    <!-- 3D visualization will be added here -->
+                </div>
+                <div class="frontend-text">
+                    <p class="frontend-description">
+                        Creating polished, responsive interfaces with modern frameworks and animation libraries.
+                        I focus on smooth interactions, clean design systems, and exceptional user experiences.
+                    </p>
+                    <div class="frontend-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🎨</div>
+                            <div class="feature-text">
+                                <h4>Modern Frameworks</h4>
+                                <p>React, Vue, and vanilla JavaScript mastery</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✨</div>
+                            <div class="feature-text">
+                                <h4>Animation</h4>
+                                <p>GSAP, Three.js, and CSS transitions</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📱</div>
+                            <div class="feature-text">
+                                <h4>Responsive Design</h4>
+                                <p>Mobile-first, accessible interfaces</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Let's Connect</span>
+                <h2 class="section-title">Get in Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-card" id="contact-card">
+                    <div class="contact-info">
+                        <h3 class="contact-heading">Start a Conversation</h3>
+                        <p class="contact-text">
+                            I'm always open to discussing new projects, creative ideas, or opportunities to be part of
+                            your vision.
+                        </p>
+                        <div class="contact-methods">
+                            <a href="mailto:kab6168@gmail.com" class="contact-method">
+                                <span class="method-icon">📧</span>
+                                <span class="method-text">kab6168@gmail.com</span>
+                            </a>
+                            <a href="tel:+923186112144" class="contact-method">
+                                <span class="method-icon">📱</span>
+                                <span class="method-text">+92 318 6112144</span>
+                            </a>
+                            <a href="https://github.com/Kabirunbeing" target="_blank" rel="noopener noreferrer"
+                                class="contact-method">
+                                <span class="method-icon">💻</span>
+                                <span class="method-text">github.com/Kabirunbeing</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">© 2024 Kabeer. Crafted with precision and purpose.</p>
+                <div class="footer-links">
+                    <a href="#hero" class="footer-link">Back to Top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
